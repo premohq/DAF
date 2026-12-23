@@ -2,6 +2,8 @@
 
 ![Overview of the feed posts](overview.jpg)
 
+> **Newer set:** [**The Commedia**](commedia/README.md), nine engraved posters with the same eight prices, one scene from Dante for each bottle.
+
 These ads were rendered with [Dante's Ad Forge](https://premohq.github.io/DAF/) from in-store photos. Captions, hashtags, alt text, and a 2-week posting plan are in **[`social-media-descriptions.txt`](social-media-descriptions.txt)**.
 
 | # | Ad | Price |

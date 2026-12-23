@@ -1,0 +1,295 @@
+DANTE'S LIQUORS: SOCIAL MEDIA DESCRIPTIONS
+Ad set: The Commedia (nine posters, one for each circle)
+Store line: 2305 FL-7, Hollywood · Inside Sedano's Plaza
+
+==========================================================================
+HOW TO USE THIS FILE
+==========================================================================
+
+Each numbered section matches a folder in /ads/commedia. Copy the caption,
+then paste the hashtags at the end (or in the first comment).
+
+Files in each folder:
+  feed_4x5.jpg        Instagram / Facebook feed post (1080x1350). Use this first.
+  square_1x1.jpg      Grid posts, Facebook, Google Business Profile (1080x1080)
+  story_9x16.jpg      Instagram / Facebook Stories, WhatsApp Status (1080x1920).
+                      The top and bottom are kept clear for the app's buttons.
+  reel_9x16.mp4       Reels / TikTok / YouTube Shorts: 6 seconds (the price list
+                      is 8). Silent, so add a sound in the app.
+                      For the cover, pick a frame near the end, when the price is up.
+  wide_16x9.jpg       X (Twitter), Facebook link posts, YouTube community (1920x1080)
+  window_display_3840x2160.png
+                      In-store window monitor. Landscape file with the rotated
+                      layout the current window monitors use.
+
+BEFORE YOU POST: every price comes from the handwritten shelf tag in the
+store photos. Check it still matches the shelf. If it changed, don't post the ad.
+
+Every caption ends with "21+ only. Please drink responsibly." Keep that line in.
+If you BOOST or run any of these as paid ads, set the audience to 21+.
+Meta requires this for alcohol ads in the US.
+
+Suggested order: start with 09 (the price list) and pin it. Then post one
+bottle at a time, 01 to 08. The feed crops look like a set of posters on the grid.
+
+
+==========================================================================
+01  ENTER HERE. | La Puerta Negra Reposado 1 L | $14.99
+    Folder: ads/commedia/01_la-puerta-negra-reposado/
+==========================================================================
+
+CAPTION
+Enter here. 🚪
+
+The most famous gate in literature says to abandon all hope. Ours says
+$14.99. La Puerta Negra Reposado, 100% puro de agave, in a full 1 liter bottle.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #LaPuertaNegra #TequilaReposado #Reposado #Tequila #DantesInferno
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION (X / Stories / Threads)
+Enter here. La Puerta Negra Reposado, 1 liter, $14.99. Dante's Liquors, 2305 FL-7
+Hollywood (inside Sedano's Plaza). 21+ · Drink responsibly. #Tequila #HollywoodFL
+
+ALT TEXT
+Red and black engraved poster of a tall gothic gate standing open with gold light
+behind it. A bottle of La Puerta Negra Reposado stands on the threshold.
+Text: "Enter here. La Puerta Negra Reposado, 1 liter, $14.99."
+
+
+==========================================================================
+02  THE SILVER KEY. | La Puerta Negra Blanco 1 L | $13.99
+    Folder: ads/commedia/02_la-puerta-negra-blanco/
+==========================================================================
+
+CAPTION
+The silver key. 🗝️
+
+In Dante's Purgatory, an angel guards the gate with two keys: one gold, one
+silver. The gold one is the Reposado. This is the silver one. La Puerta Negra
+Blanco, 100% puro de agave, 1 liter, $13.99.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #LaPuertaNegra #TequilaBlanco #Blanco #Tequila #Margaritas
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION
+The silver key. La Puerta Negra Blanco, 1 liter, $13.99. Dante's Liquors, 2305 FL-7
+Hollywood (inside Sedano's Plaza). 21+ · Drink responsibly. #Tequila #HollywoodFL
+
+ALT TEXT
+Blue engraved poster of a dark gate with a giant keyhole full of white light.
+A bottle of La Puerta Negra Blanco stands in the keyhole.
+Text: "The silver key. La Puerta Negra Blanco, 1 liter, $13.99."
+
+
+==========================================================================
+03  TWO SOULS, ONE PRICE. | Patrón Reposado 375 mL | 2 for $41.99
+    Folder: ads/commedia/03_patron-reposado-2-for/
+==========================================================================
+
+CAPTION
+Two souls, one price. 🌪️
+
+Dante met two lovers who could never be pulled apart, not even by the wind.
+Same idea here: two 375 mL bottles of Patrón Reposado, 2 for $41.99. Keep one,
+give one.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #Patron #PatronReposado #TequilaReposado #Tequila #2For
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION
+Two souls, one price. Patrón Reposado 375 mL, 2 for $41.99. Dante's Liquors,
+2305 FL-7 Hollywood (inside Sedano's Plaza). 21+ · Drink responsibly. #Patron
+
+ALT TEXT
+Pink and plum engraved poster of a swirling wind with two bottles of Patrón
+Reposado floating in it, leaning toward each other.
+Text: "Two souls, one price. Patrón Reposado, two 375 mL bottles, 2 for $41.99."
+
+
+==========================================================================
+04  NEVER TRAVEL ALONE. | Casamigos 2-Pack | $39.99 | SALE
+    Folder: ads/commedia/04_casamigos-2-pack/
+==========================================================================
+
+CAPTION
+Never travel alone. 🌅
+
+Dante had Virgil. The Blanco has the Reposado. The Casamigos 2-Pack has one
+375 mL bottle of each, and it's on sale for $39.99.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #Casamigos #CasamigosTequila #Tequila #GiftIdeas #SalePrice
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION
+Never travel alone. Casamigos 2-Pack, 1 Blanco + 1 Reposado (375 mL each), on sale
+for $39.99. Dante's Liquors, 2305 FL-7 Hollywood. 21+ · Drink responsibly.
+
+ALT TEXT
+Orange and dark green engraved poster of a big sun rising over rows of agave.
+A teal Casamigos gift box with two bottles stands in the field.
+Text: "Never travel alone. Casamigos 2-Pack, sale $39.99."
+
+
+==========================================================================
+05  FIRST LIGHT. | Teremana Blanco 1 L | $29.99
+    Folder: ads/commedia/05_teremana-blanco/
+==========================================================================
+
+CAPTION
+First light. 🌄
+
+After all that darkness, Dante walks out onto a quiet beach and sees the sky
+turn. That's the mood. Teremana Blanco small batch tequila, 1 liter, $29.99.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #Teremana #TeremanaTequila #TequilaBlanco #Tequila #SmallBatch
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION
+First light. Teremana Blanco, 1 liter, $29.99. Dante's Liquors, 2305 FL-7 Hollywood
+(inside Sedano's Plaza). 21+ · Drink responsibly. #Teremana #HollywoodFL
+
+ALT TEXT
+Engraved poster of dawn over the sea in blue, lilac and peach, with a mountain
+island and agave plants. A bottle of Teremana Blanco stands on the shore.
+Text: "First light. Teremana Blanco, 1 liter, $29.99."
+
+
+==========================================================================
+06  HEAVEN-SIZED. | Absolut Vodka 1.75 L | $32.99
+    Folder: ads/commedia/06_absolut-1-75/
+==========================================================================
+
+CAPTION
+Heaven-sized. ☁️
+
+Nine rings of light, one very large bottle. The Absolut Vodka 1.75 L handle
+is $32.99.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #Absolut #AbsolutVodka #Vodka #Paradiso #PartySize
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION
+Heaven-sized. Absolut Vodka, 1.75 L, $32.99. Dante's Liquors, 2305 FL-7 Hollywood
+(inside Sedano's Plaza). 21+ · Drink responsibly. #Absolut #HollywoodFL
+
+ALT TEXT
+Blue and white engraved poster of rings of light above a bank of clouds. A large
+bottle of Absolut Vodka rises out of the clouds.
+Text: "Heaven-sized. Absolut Vodka, 1.75 L handle, $32.99."
+
+
+==========================================================================
+07  HELL FROZE OVER. | Frïs Vodka 1.75 L | $10.99 | SALE
+    Folder: ads/commedia/07_fris-1-75/
+==========================================================================
+
+CAPTION
+Hell froze over. 🧊
+
+It's actually in the book: the very bottom of Dante's Inferno is a frozen
+lake. Fitting place for the Frïs Vodka 1.75 L handle, on sale for $10.99.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #FrisVodka #Vodka #HellFrozeOver #SalePrice #DantesInferno
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION
+Hell froze over. Frïs Vodka, 1.75 L, on sale for $10.99. Dante's Liquors, 2305 FL-7
+Hollywood (inside Sedano's Plaza). 21+ · Drink responsibly. #Vodka #HollywoodFL
+
+ALT TEXT
+Pale blue engraved poster of a frozen lake with tall ice crystals. A bottle of
+Frïs Vodka stands in the ice.
+Text: "Hell froze over. Frïs Vodka, 1.75 L handle, sale $10.99."
+
+
+==========================================================================
+08  THE LOWEST CIRCLE. | Barton Vodka 1.75 L | $10.49 | SALE
+    Folder: ads/commedia/08_barton-1-75/
+==========================================================================
+
+CAPTION
+The lowest circle. ⬇️
+
+Go down far enough and you find the lowest price in this set. Barton Vodka,
+1.75 L handle, on sale for $10.49.
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #BartonVodka #Vodka #SalePrice #DantesInferno #PartySize
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #LiquorStore
+
+SHORT VERSION
+The lowest circle. Barton Vodka, 1.75 L, on sale for $10.49. Dante's Liquors,
+2305 FL-7 Hollywood (inside Sedano's Plaza). 21+ · Drink responsibly. #Vodka
+
+ALT TEXT
+Yellow and black engraved poster looking across a deep pit of ringed terraces.
+A bottle of Barton Vodka stands on the lit floor at the bottom.
+Text: "The lowest circle. Barton Vodka, 1.75 L handle, sale $10.49."
+
+
+==========================================================================
+09  ALL YE WHO ENTER HERE PAY THESE PRICES. | Price list, all 8
+    Folder: ads/commedia/09_all-ye-who-enter/
+==========================================================================
+
+CAPTION
+All ye who enter here pay these prices. 🔥
+
+La Puerta Negra Reposado 1 L: $14.99
+La Puerta Negra Blanco 1 L: $13.99
+Patrón Reposado 375 mL: 2 for $41.99
+Casamigos 2-Pack (2 x 375 mL): $39.99 (sale)
+Teremana Blanco 1 L: $29.99
+Absolut Vodka 1.75 L: $32.99
+Frïs Vodka 1.75 L: $10.99 (sale)
+Barton Vodka 1.75 L: $10.49 (sale)
+
+📍 Dante's Liquors: 2305 FL-7, Hollywood (inside Sedano's Plaza)
+21+ only. Please drink responsibly.
+
+HASHTAGS
+#DantesLiquors #LiquorStore #Tequila #Vodka #DantesInferno #SalePrice
+#HollywoodFL #HollywoodFlorida #BrowardCounty #SouthFlorida #954 #ShopLocal
+
+SHORT VERSION
+All ye who enter here pay these prices. Tequila from $13.99, vodka handles from
+$10.49. Dante's Liquors, 2305 FL-7 Hollywood (inside Sedano's Plaza). 21+ · Drink
+responsibly. #DantesLiquors #HollywoodFL
+
+ALT TEXT
+Red and gold engraved poster of a gothic doorway with a price list inside it:
+La Puerta Negra Reposado $14.99, La Puerta Negra Blanco $13.99, Patrón Reposado
+2 for $41.99, Casamigos 2-Pack $39.99, Teremana Blanco $29.99, Absolut $32.99,
+Frïs $10.99, Barton $10.49.
