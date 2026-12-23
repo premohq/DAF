@@ -157,7 +157,7 @@ def fris():
     m = poly_mask(a.shape[:2], seg); L = lumi(a)
     warm = soft(((a[..., 0] - a[..., 2]) > -.01) & (L < .75), 6); a = neutral(a, warm, (.62, .84, 1.08), .85, 1.15)
     a = (a ** .88 * np.float32([.98, 1.12, 1.16])).clip(0, 1); x, y = d((1789, 646))[0]
-    a = text(a, 'SMOOTH', (x, y - 11), 19, (28, 34, 62), 'Jost-600.ttf', 1, 3, ((x - 50, y - 18, x + 50, y + 17), (.35, .75)), .7, .95, 5); a = text(a, 'AS ICE', (x, y + 11), 19, (28, 34, 62), 'Jost-600.ttf', 1, 3, None, .7)
+    a = text(a, 'SMOOTH', (x, y - 11), 19, (28, 34, 62), 'Jost-600.ttf', 1, 3, ((x - 68, y - 21, x + 68, y + 20), (.45, .8)), .7, .95, 5); a = text(a, 'AS ICE', (x, y + 11), 19, (28, 34, 62), 'Jost-600.ttf', 1, 3, None, .7)
     dbg(a, m, 'fris'); a, m = straighten(a, m, .3, .9); save(sharpen(curve(a.clip(0, 1), .45), 2, .35), m, 'fris')
 def teremana():
     a = rgb(SC + 'x4_tere_a.png'); k = 1 / .9583; d = lambda *p: [((x - 974) * k, y * k) for x, y in p]

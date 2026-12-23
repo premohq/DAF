@@ -179,7 +179,6 @@ def agave_field():
 
 # ---------- Teremana: the island mountain at first light -----------------------------------
 def island():
-    r = np.random.default_rng(3)
     def sea(X, Y): return -.35 + .07 * np.sin(Y * 2.1 + 1.3 * np.sin(X * .35)) * np.exp(-Y / 60) + .05 * np.sin(X * 1.1 + Y * .9)
     terrain((-110, 110), (-9, 160), sea, 420, 700, hu=lambda X, Y, Z: Y * .55 + Z * 2.2, hv=lambda X, Y, Z: X + Y * .4, val=.55, power=2.)
     n = 620; a = np.linspace(0, 2 * np.pi, n, endpoint=False); prof = [(23., -1.), (21.5, .8), (20.0, 2.2)]; R0, Z0 = 17.2, 3.0
@@ -190,7 +189,6 @@ def island():
     q = np.array(q); m = len(q); R = np.repeat(q[:, 0], n); Z = np.repeat(q[:, 1], n); TH = np.tile(a, m); B = np.stack([R * np.cos(TH), R * np.sin(TH), Z * .6], 1)
     n1 = fbm(B, .16, 6, 4, True); n2 = fbm(B, .5, 4, 6); R2 = R * (1 - .0) - (n1 - 1) * 1.15 * np.clip(R / 8, .15, 1) + n2 * .35; Zs = Z + TH / (2 * np.pi) * 0 + n2 * .25
     mesh(np.stack([R2 * np.cos(TH) * .62, R2 * np.sin(TH) * .62 + 92, Zs * .49], 1), grid_faces(m, n, True), Zs * .9 + n1 * .8, TH * 16 + n2, .72, 1, smooth=False)
-    for i in range(26): x = r.normal(0, 2.0); y = 92 + r.normal(0, 1.6); lathe([(.02, 0), (.32, .3), (.42, .6), (.26, 1.0), (.02, 1.3)], (x * .6, y, (Z0 + .9) * .49), 10, .35)
     terrain((-9, 9), (-6, 3.2), lambda X, Y: .02 - .07 * (np.abs(X) / 3) ** 2 - np.clip(Y - .9, 0, 9) * .3 + .10 * fbm(np.stack([X, Y, X * 0], 1), .9, 4, 1) * np.clip(np.hypot(X, Y) - .5, 0, 1), 260, 160, hu=lambda X, Y, Z: Y * .8 + Z * 2 + .2 * X, val=.7)
     for i, (x, y, s) in enumerate(((-1.75, -1.0, 1.45), (1.8, -.9, 1.5), (-.62, -1.2, 1.06), (.60, -1.25, 1.08), (-3.2, .1, 1.7), (3.3, .2, 1.7), (.0, -1.6, .95))): agave((x, y, -.2), s, 34, 800 + i, 5, .62, lo=2)
     light('SUN', (13, 9, 7), 3.6, (0, 0, 0), .02); light('SUN', (-3, -12, 6), .55, (0, 0, 0), .2); ambient(.2)
